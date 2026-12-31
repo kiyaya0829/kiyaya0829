@@ -7,11 +7,11 @@
 
 Hi, I’m Wang Zi. I build tools that help AI agents work together and desktop apps that make everyday tasks a little easier.
 
-**Public tools** · [YayaShare](https://github.com/kiyaya0829/YayaShare) (English README) · [NetPeek](https://github.com/kiyaya0829/NetPeek) (Chinese README)
+**Public repos** · [echopulse-core](https://github.com/kiyaya0829/echopulse-core) (English README) · [YayaShare](https://github.com/kiyaya0829/YayaShare) (English README) · [NetPeek](https://github.com/kiyaya0829/NetPeek) (Chinese README)
 
 ## Selected Systems
 
-*Design notes only. The source code is private.*
+*Private personal systems; open-source core linked where available.*
 
 ### SilverNest · 渡鸦栖庭
 
@@ -19,7 +19,7 @@ Bring several AI agents into one desktop discussion. A shared local history lets
 
 ### EchoPulse · 岚音
 
-A personal AI companion that remembers past conversations and checks in on a schedule. You can read a reply while its audio is still being generated.
+A personal AI companion that remembers past conversations and checks in on a schedule. You can read a reply while its audio is still being generated. Open-source core: [echopulse-core](https://github.com/kiyaya0829/echopulse-core) (MIT, offline Mock mode included; personal artwork and private deployment stay private).
 
 ### Argent Corvus Capital · ACC · 银鸦资本
 
